@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Agriculture </title>
+    <link rel="stylesheet" href="agriculture.css">
+</head>
+<body>
+    <div class="abc">
+        <h1> Farmers </h1>
+        <hr>
+        <div>
+           <img src="plumber.jpeg" alt="plumber image" width="100px" height="100px"class="img_deg">
+           <label for="username"><b> Yallappa </b></label>
+           <br>
+           <label for="ph no"><b> 9654665454 </b></label>
+           <br>
+           <label for="gender"><b> Male </b></label>
+           <br>
+           <label for="age"><b> 45 </b></label>
+           <br>
+           <label for="availability"><b> custom </b></label>
+           <br>
+           <label for="Domain"><b> Farmer </b></label>
+           <br>
+        </div>
+        <hr>
+        <div>
+           <img src="plumber.jpeg" alt="plumber image" width="100px" height="100px"class="img_deg">
+           <label for="username"><b> Renukha </b></label>
+           <br>
+           <label for="ph no"><b> 9546565546 </b></label>
+           <br>
+           <label for="gender"><b> Female </b></label>
+           <br>
+           <label for="age"><b> 38 </b></label>
+           <br>
+           <label for="availability"><b> Custom </b></label>
+           <br>
+           <label for="Domain"><b> Farmer </b></label>
+           <br>
+           <hr>
+        </div>
+      </div>
+</body>
+</html>

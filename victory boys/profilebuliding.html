@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build Your Profile</title>
+    <link rel="stylesheet" href="profilebuliding.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="navbar">
+      <div class="icon">
+          <h2 class="logo">LaborLink</h2>
+      </div>
+
+      <div class="menu">
+          <ul>
+              <li><a href="index.html">HOME</a></li>
+             
+              <li><a href="services.html">SERVICE</a></li>
+              <li><a href="profilebuliding.html">RIGISTER</a></li>
+              <li><a href="C">CONTACT</a></li>
+              <li><a href="login.html">LOGIN</a></li>
+          </ul>
+      </div>
+
+      <div class="search">
+          <input class="srch" type="search" name="" placeholder="Type To text">
+          <a href="#"> <button class="btn">Search</button></a>
+      </div>
+
+  </div> 
+   
+    <div class="Tital">
+      <div class="heding">
+       <h1 >Build Your Profile</h1>
+      </div>
+       <br>
+       <div class="List">
+          <form action="\action" method="post">
+             <div class="type">
+                <label for="username"><b>Enter your name:</b></label>
+                <input type="text" id="username" placeholder="Enter your name" required>
+                <br>
+                <label for="phoneNumber"><b>Enter your phone number:</b></label>
+                <input type="number" id="phoneNumber" placeholder="Enter your phone number" required>
+                <br>
+             </div>
+
+            <div>
+               <b>Select your gender:</b>
+               <br>
+               <input type="radio" id="male" name="gender" value="male">
+               <label for="male">Male</label>
+               <br>
+               <input type="radio" id="female" name="gender" value="female">
+               <label for="female">Female</label>
+               <br>
+               <input type="radio" id="others" name="gender" value="others">
+               <label for="others">Others</label>
+               <br>
+            </div>
+
+            <div>
+               <b>Select your age group:</b>
+               <br>
+               <input type="radio" id="20-30" name="age" value="20-30">
+               <label for="20-30">20-30</label>
+               <br>
+               <input type="radio" id="31-40" name="age" value="31-40">
+               <label for="31-40">31-40</label>
+               <br>
+               <input type="radio" id="41-50" name="age" value="41-50">
+               <label for="41-50">41-50</label>
+               <br>
+               <input type="radio" id="51-60" name="age" value="51-60">
+               <label for="51-60">51-60</label>
+               <br>
+            </div>
+
+           <div>
+            <b>Choose your availability:</b>
+            <br>
+            <select name="availability" id="availability">
+               <option value="custom">Custom</option>
+               <option value="everyday">Everyday</option>
+               <option value="weekend">Weekend</option>
+            </select>
+         </div>
+         
+         <div>
+            <b>Choose your Domain:</b>
+            <br>
+            <select name="availability" id="availability">
+               <option value="Plumber">Plumber</option>
+               <option value="Agriculture">Agriculture</option>
+               <option value="Sherf">Sherf</option>
+               <option value="Welder">Welder</option>
+               <option value="Carpenter">Carpenter</option>
+            </select>
+         </div>
+
+           <div>
+              <b>Upload your photo:</b>
+              <br>
+              <input type="file" id="uploadPhoto" name="photo">
+           </div>
+
+           <div>
+              <input type="checkbox" id="terms" name="terms">
+              <label for="terms">I approve the terms and conditions.</label>
+           </div>
+
+           <button type="submit">Submit</button>
+          </form>
+       </div>
+    </div>
+</body>
+</html>

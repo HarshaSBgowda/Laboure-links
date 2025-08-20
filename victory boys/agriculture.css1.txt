@@ -1,0 +1,14 @@
+.abc{
+    width: 1400px;
+    height: 400px;
+    position: absolute;
+    left: 00px;
+    border-radius: 10px;
+    padding: 25px;
+ }
+h1{
+    text-align: center;
+}
+.img_deg{
+    float: left;
+}

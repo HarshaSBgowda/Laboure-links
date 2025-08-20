@@ -1,0 +1,102 @@
+/* Global Styles */
+ /*body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}*/
+
+h1 {
+    
+    color: orange;
+    margin-bottom: 20px;
+}
+.title{
+    top: 600px;
+}
+
+/* Form Styles */
+ form {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    display: inline-block;
+    color: #333;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="file"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type="radio"] {
+    margin-right: 10px;
+}
+
+div {
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+/* Responsive Styles */
+/*.main{
+    width: 100%;
+    height: 100vh;
+    margin: auto;
+    background-size: cover;
+    background-position: center;
+}*/
+.List{
+   width: 250px;
+   height: 380px;
+   position: absolute;
+   top: 200px;
+   left: 600px;
+   border-radius: 10px;
+   padding: 25px;
+}
+.Tital{
+    background-color:black;
+}
+.heding{
+    top: 10px;
+    margin-left: 50px;
+    margin-top: 10px;
+}

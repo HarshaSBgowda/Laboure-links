@@ -1,0 +1,77 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 320px; /* Adjusting width for consistent layout */
+}
+
+.rounded-image {
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+}
+
+.detiles {
+    padding: 15px;
+    text-align: center;
+}
+
+.detiles h3 {
+    font-size: 1.5em;
+    margin: 10px 0;
+    color: #333;
+}
+
+.detiles p {
+    font-size: 1em;
+    color: #666;
+    margin: 10px 0;
+}
+
+.action-btn {
+    background-color: #15e971;
+    color: #fff;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.action-btn:hover {
+    background-color: #0056b3;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+form button {
+    margin-bottom: 10px;
+}
